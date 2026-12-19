@@ -1,1 +1,1 @@
-window.RADAR_DATA = {"generatedAt": "2026-12-20 00:00", "historyDays": 8, "keywords": [], "recent": []};
+window.RADAR_DATA = {"generatedAt": "2026-12-20 04:00", "historyDays": 8, "keywords": [], "recent": []};
